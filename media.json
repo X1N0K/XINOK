@@ -1,2 +1,13 @@
-[{"type":"video","titre":"TOUS LES COMPLOTS DU MONDE RÉUNIS EN UN SEUL ENDROIT 👽","lien":"https://www.youtube.com/watch?v=SkK7K5EOZwg","actif":true},
+[
+ {
+  "type": "video",
+  "titre": "TOUS LES COMPLOTS DU MONDE RÉUNIS EN UN SEUL ENDROIT 👽",
+  "lien": "https://www.youtube.com/watch?v=SkK7K5EOZwg",
+  "actif": true,
+  "client": "",
+  "tags": [
+   "BESTOF"
+  ],
+  "description": ""
+ }
 ]
