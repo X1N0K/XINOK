@@ -16,16 +16,6 @@
    }
   },
   {
-   "nom": "Concept art",
-   "icone": "✨",
-   "lignes": "Concept art graphique | 45 € | 200 € | 1 concept finalisé\nConcept art vidéo | dès 50 € | dès 220 € | Animation, motion ou overlay animé",
-   "combos": [],
-   "extras": {
-    "Concept art graphique": [],
-    "Concept art vidéo": []
-   }
-  },
-  {
    "nom": "Identité & stream",
    "icone": "🎮",
    "lignes": "Logo | 15 € | 65 € | 1 proposition, fichier PNG\nBannière | 25 € | 110 € | YouTube, Twitch ou X\nPack overlay | 70 € | 300 € | Cadre caméra et écrans de stream",
@@ -34,6 +24,16 @@
     "Logo": [],
     "Bannière": [],
     "Pack overlay": []
+   }
+  },
+  {
+   "nom": "Concept art",
+   "icone": "✨",
+   "lignes": "Concept art graphique | 45 € | 200 € | 1 concept finalisé\nConcept art vidéo | dès 50 € | dès 220 € | Animation, motion ou overlay animé",
+   "combos": [],
+   "extras": {
+    "Concept art graphique": [],
+    "Concept art vidéo": []
    }
   },
   {
